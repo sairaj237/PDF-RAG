@@ -18,8 +18,8 @@ Context from PDF:
 
 # ─── Page config ──────────────────────────────────────────────────────────────
 
-st.set_page_config(page_title="AskThePDF", page_icon="📄", layout="centered")
-st.title("📄 AskThePDF")
+st.set_page_config(page_title="PDF Q&A", page_icon="📄", layout="centered")
+st.title("📄 PDF Q&A")
 
 # ─── Session state ────────────────────────────────────────────────────────────
 
